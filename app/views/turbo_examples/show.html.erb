@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @turbo_example %>
+
+<div>
+  <%= link_to "Edit this turbo example", edit_turbo_example_path(@turbo_example) %> |
+  <%= link_to "Back to turbo examples", turbo_examples_path %>
+
+  <%= button_to "Destroy this turbo example", @turbo_example, method: :delete %>
+</div>

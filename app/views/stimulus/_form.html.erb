@@ -1,0 +1,35 @@
+<%= form_with(model: stimulu) do |form| %>
+  <% if stimulu.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(stimulu.errors.count, "error") %> prohibited this stimulu from being saved:</h2>
+
+      <ul>
+        <% stimulu.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :title, style: "display: block" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div data-controller="char-count">
+    <%= form.label :description, style: "display: block" %>
+    <%= form.text_field :description, 
+      data: {
+        "char-count-target": "input",
+        action: 'input->char-count#update'
+      }
+    %>
+    <p>
+      Caracteres: <span data-char-count-target="count">0</span>
+    </p>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

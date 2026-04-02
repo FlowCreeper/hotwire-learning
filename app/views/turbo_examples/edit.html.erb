@@ -1,0 +1,12 @@
+<% content_for :title, "Editing turbo example" %>
+
+<h1>Editing turbo example</h1>
+
+<%= render "form", turbo_example: @turbo_example %>
+
+<br>
+
+<div>
+  <%= link_to "Show this turbo example", @turbo_example %> |
+  <%= link_to "Back to turbo examples", turbo_examples_path %>
+</div>

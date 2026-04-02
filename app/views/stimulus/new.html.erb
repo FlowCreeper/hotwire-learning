@@ -1,0 +1,13 @@
+<%= turbo_frame_tag "new_stimulu_modal" do %>
+  <% content_for :title, "New stimulu" %>
+
+  <h1>New stimulu</h1>
+
+  <%= render "form", stimulu: @stimulu %>
+
+  <br>
+
+  <div>
+    <%= link_to "Back to stimulus", stimulus_path %>
+  </div>
+<% end %>

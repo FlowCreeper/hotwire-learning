@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @stimulu %>
+
+<div>
+  <%= link_to "Edit this stimulu", edit_stimulu_path(@stimulu) %> |
+  <%= link_to "Back to stimulus", stimulus_path %>
+
+  <%= button_to "Destroy this stimulu", @stimulu, method: :delete %>
+</div>

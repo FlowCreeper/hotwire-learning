@@ -1,0 +1,5 @@
+<%= turbo_stream.replace "new_stimulu_modal", partial: "stimulus/new_button" %>
+<%= turbo_stream.append "stimulus",
+    partial: "stimulus/stimulu",
+    locals: { stimulu: @stimulu }
+%>

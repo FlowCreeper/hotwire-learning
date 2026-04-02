@@ -1,0 +1,22 @@
+<%= form_with(model: turbo_example) do |form| %>
+  <% if turbo_example.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(turbo_example.errors.count, "error") %> prohibited this turbo_example from being saved:</h2>
+
+      <ul>
+        <% turbo_example.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :title, style: "display: block" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

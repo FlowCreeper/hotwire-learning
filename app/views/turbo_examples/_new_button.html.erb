@@ -1,0 +1,5 @@
+<%= turbo_frame_tag "new_turbo_example_modal" do %>
+  <%= link_to "New turbo example",
+      new_turbo_example_path,
+      data: { turbo_frame: "new_turbo_example_modal" } %>
+<% end %>

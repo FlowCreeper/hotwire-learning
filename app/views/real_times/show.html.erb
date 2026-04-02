@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @real_time %>
+
+<div>
+  <%= link_to "Edit this real time", edit_real_time_path(@real_time) %> |
+  <%= link_to "Back to real times", real_times_path %>
+
+  <%= button_to "Destroy this real time", @real_time, method: :delete %>
+</div>

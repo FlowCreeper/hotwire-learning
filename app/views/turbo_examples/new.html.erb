@@ -1,0 +1,13 @@
+<% content_for :title, "New turbo example" %>
+
+<%= turbo_frame_tag "new_turbo_example_modal" do %>
+  <h1>New Turbo Example</h1>
+
+  <%= render "form", turbo_example: @turbo_example %>
+<% end %>
+
+<br>
+
+<div>
+  <%= link_to "Back to turbo examples", turbo_examples_path %>
+</div>

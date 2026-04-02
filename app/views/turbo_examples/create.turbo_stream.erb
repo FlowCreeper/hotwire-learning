@@ -1,0 +1,5 @@
+<%= turbo_stream.replace "new_turbo_example_modal", partial: "turbo_examples/new_button"%>
+<%= turbo_stream.append "turbo_examples",
+    partial: "turbo_examples/turbo_example",
+    locals: {turbo_example: @turbo_example}
+%>

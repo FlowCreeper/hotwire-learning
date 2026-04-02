@@ -1,0 +1,11 @@
+<h1>Mensagens em tempo real</h1>
+
+<%= form_with(model: RealTime.new, data: { turbo_stream: true, turbo_frame: "_top" }) do |form| %>
+  <%= form.text_area :message %><br>
+  <%= form.submit "Postar mensagem" %>
+<% end %>
+
+<div id="real_times">
+  <%= turbo_stream_from "real_times" %>
+  <%= render @real_times %>
+</div>

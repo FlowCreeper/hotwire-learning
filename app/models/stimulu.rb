@@ -1,0 +1,2 @@
+class Stimulu < ApplicationRecord
+end

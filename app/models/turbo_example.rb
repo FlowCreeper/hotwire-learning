@@ -1,0 +1,2 @@
+class TurboExample < ApplicationRecord
+end
